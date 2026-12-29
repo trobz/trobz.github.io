@@ -76,6 +76,14 @@ tools:
     site: https://trobz.ai/blog/agent-skills-claude-code-explained/
     siteLabel: Blog post
     group: A
+  - name: odoo-repos
+    slug: odoo-repos
+    desc: Clones Odoo/OCA repositories and keeps them up to date.
+    longDesc: Pick modules or repositories and a version, and it clones what they need, with worktree support, a terminal UI, and a systemd timer for scheduled updates. Local work is never touched; anything that can't fast-forward is skipped and reported.
+    url: https://github.com/trobz/odoo-repos
+    site: https://trobz.github.io/
+    siteLabel: Website
+    group: A
   - name: odoo-module-migrator
     slug: odoo-module-migrator
     desc: Automates Odoo module upgrades across versions. (OCA)
